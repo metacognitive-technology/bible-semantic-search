@@ -16,7 +16,13 @@ A fully local, privacy-respecting semantic search engine for the Bible, powered 
    pip install -r requirements.txt
    ```
 
-2. **Download raw Bible texts** (Ensure you have `kjv.json`, `nkjv.json`, and `niv_raw.json` in your directory. A downloader script `dl_niv.py` is included for the NIV).
+2. **Download raw Bible texts:**
+   Run the included downloader scripts to automatically fetch the JSON database files for each translation from GitHub:
+   ```bash
+   python3 dl_kjv.py
+   python3 dl_nkjv.py
+   python3 dl_niv.py
+   ```
 
 3. **Run the AI Indexers:**
    This reads every verse and uses the AI model to calculate its mathematical vector coordinate. *(Note: This can take several minutes to an hour depending on your CPU).*
